@@ -27,10 +27,6 @@ Contributions à l'organisation [KomplexKapharnaum](https://github.com/KomplexKa
 
 Formateur technique pour un organisme certifié Qualiopi (2026) : parcours **« Contrôleur Créatif »** de 35 h, construit autour d'une carte ESP32-S3 MIDI / OSC / Art-Net.
 
-## IA souveraine (2024-2026, clos)
-
-Architecte de **[ailiance](https://github.com/ailiance)**, infrastructure d'IA souveraine : gateway LLM compatible OpenAI, adaptateurs LoRA entraînés sur MLX et CUDA, plus de 30 modèles publiés sur Hugging Face ([Ailiance-fr](https://huggingface.co/Ailiance-fr), [clemsail](https://huggingface.co/clemsail)), serveurs MCP et banc d'évaluation EU AI Act iact-bench (dépôt privé). Projet clos ; les dépôts publics restent consultables.
-
 ## Recherche ouverte
 
 **[Hypneum Lab](https://github.com/hypneum-lab)** — recherche ouverte en IA cognitive autour du cadre GENIAL, avec préenregistrement des études sur OSF.
@@ -47,4 +43,4 @@ Clément Saillant — embedded electronics & firmware designer near Lyon, France
 I design boards in KiCad and write C/C++ firmware for ESP32/ESP32-S3, STM32 and Teensy 4.1 (FreeRTOS, ESP-IDF, PlatformIO).
 Field protocols: DMX, Art-Net, MIDI, OSC, RS485/Modbus RTU, CAN, I²C, SPI, MQTT, BLE, with automated tests and CI.
 Lead author of the KXKM battery management unit (up to 32 packs) and the LEDcurtain Art-Net node at KomplexKapharnaum.
-Also a technical trainer, former architect of the ailiance sovereign-AI stack (2024-2026), and open researcher at Hypneum Lab.
+Also a technical trainer, former architect of a sovereign-AI stack (2024-2026, closed), and open researcher at Hypneum Lab.
